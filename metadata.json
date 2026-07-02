@@ -1,0 +1,6 @@
+{
+  "name": "Maxwell Amponsah Platform",
+  "description": "Full-stack personal portfolio, CMS, resources, speaking and testimonial management platform for Maxwell Amponsah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
